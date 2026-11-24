@@ -34,7 +34,7 @@
 
     Episode 16 - Olivia Rodrigo - drop dead - Another artist who is ultra talented.  This song isn't necessarily on my hit list.  Regardless, it has an aesthitic quality which marks her work in general.  She has that little extra that puts her in the super star realm.  Her song less also makes my heart palpitate.  And I am digging the collaboration expectations with Chappell Roan.  It exceeds my expectations!
 
-    Episode 17 - sombr - My Body Isn't Ready - This is one of my favorite bands for 2026 - This song came on and it isn't my favorite song from them but it reminded me that it is a great oversight for me not to have sombr on my list!
+    Episode 17 - sombr - My Body Isn't Ready - This is one of my favorite bands for 2026 - This song came on and it isn't my favorite song from them but it reminded me that it is a great oversight for me not to have sombr on my list!  Homewrecker is another great one.  These guys are so talented.
 
     Episode 18 - Jacques Brel - Ne me quitte pas - Powerful and classic, stirs up a pleading emotion
 
@@ -89,6 +89,17 @@
     Episode 43 - George Ezra - Budapest - It may just be me but I can't understand half the words in this song but oh that sound.  Ah-ooh. I'd lose it all!  Never actually knew that line!
 
     Episode 44 - Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard - Flower In A Hurricane - First of all, who are all these people.  This isn't the first song I think of when I think of Tame Impala.  I know of SZA but can't think of any songs.  I'm sure any of these (especially Tame Impala) would have made this list by themselves but this song got here particularly because the opening riffs make me think of Dire Straights, money for nothing, which brings me right back to junior high school (which totally dates me and the fact that I call it junior high school instead of middle school dates me even more)
+
+    Episode 45 - Earth Wind & Fire - September - Ba-dee-ya makes we want to move my body, yeah!
+
+    Episode 46 - Johnny Nash - I Can See Clearly Now - This is such a classic.  I can't place where or when I have seen or heard it but it seems like the song should be in every movie where an obstacle is overcome and things are getting better.  It definitely gives a sense of hope.
+
+    Episode 47 - Pharrell Williams - Happy (From "Despicable Me 2") - Feel good song that exploded into society permeating all walks of life.
+
+    Episode 48 - Lizzo - About Damn Time - What a powerhouse of a woman.  She has a presence that can't be denied.  This particular song makes me think disco.
+
+
+
 
 
 
