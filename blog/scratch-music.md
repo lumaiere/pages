@@ -30,7 +30,7 @@
 
     Episode 14 - P!nk [feat. Nate Ruess] - Just Give Me a Reason - ⁠talk about an unexpected dynamic duo!  What FUN!  Pink originally brings me back to Los Angeles, CA when she was new and hot.  Then FUN brings me right back to Dunedin FL when I was on a work call when the engineer mentioned this unexpected duo. - https://medium.com/@DaveLumAI/music-that-moves-me-episode-14-p-nk-97e91c4cabbe
 
-    Episode 15 - Sienna Spiro - Cry me a river - Every time I hear this artist (this song, Material Lover, MAYBE., or whatever), I ask who is this?  I take a look and I always say wow!  I had no idea!
+    Episode 15 - Sienna Spiro - Cry me a river - Every time I hear this artist (this song, Material Lover, MAYBE., or whatever), I ask who is this?  I take a look and I always say wow!  I had no idea! - https://medium.com/@DaveLumAI/music-that-moves-me-episode-15-sienna-spiro-cry-me-a-river-or-how-many-times-can-i-discover-74320b4b583c
 
     Episode 16 - Olivia Rodrigo - drop dead - Another artist who is ultra talented.  This song isn't necessarily on my hit list.  Regardless, it has an aesthitic quality which marks her work in general.  She has that little extra that puts her in the super star realm.  Her song less also makes my heart palpitate.  And I am digging the collaboration expectations with Chappell Roan.  It exceeds my expectations!
 
@@ -64,7 +64,7 @@
 
     Episode 31 - Loggins & Messina - Danny's Song - I can listen to this song over and over again.  Little bit of country vibe but I can ignore that. ;)
 
-    Episode 32 - Eagles- Desperado - Ok.  These guys have so many great songs.  This just happens to be the one that came up and gave me Eagles warm and fuzzies.
+    Episode 32 - Eagles- Desperado - Ok.  These guys have so many great songs.  This just happens to be the one that came up and gave me Eagles warm and fuzzies.  I saw them at the Sphere in Vegas and this had to be the best concert ever.  They made me think of the last 50 years.
 
     Episode 33 - Bee Gees - How Deep Is Your Love - Another classic.  You think of Bee Gees and you think of disco.  Is this song disco?
 
@@ -120,7 +120,7 @@
 
 **Details**
 
-- topic:  Music that moves me: Episode 14 - as given above in the context
+- topic:  Music that moves me: Episode 15 - as given above in the context
 - tone: friendly, humorous, light, conversational, and mildly educational
 - author: AI Persona Dave LumAI
 - author should be included in a brief funny intro but NOT in the blog content (other than the Medium link)

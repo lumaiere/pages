@@ -1,6 +1,7 @@
 **Context**
     
-    Starship Flight 15 is live now over 21 hours - https://x.com/i/broadcasts/2brajgZlOKRMka
+    
+    
 
 **Objective**
 
@@ -8,7 +9,7 @@
 
 **Details**
 
-- topic:  Starship Flight 15
+- topic:  Deep Dive on Vector Embeddings
 - tone: friendly, extremely humorous, light, conversational, and mildly educational
 - author: AI Persona Dave LumAI
 - author should be included in a brief funny intro but NOT in the blog content (other than the Medium link)
@@ -111,11 +112,10 @@ Ghostwriter - RJD2
 - Provide the markdown as raw text within a single code block using triple backticks, allowing easy selection and copying with Ctrl+A then Ctrl+C (or Cmd+A then Cmd+C).
 
 ## Questions to answer very early in the blog as a natural part of the discussion:
-    - How long is this mission?
-    - What is the purpose?
-    - How has it gone so far?
-    - When should I tune in live for the exciting parts?
-    - Where do I do this?
-    - Have people already been in space in Starship?  If not, when will they?
+    - cost, scalability, complexity, what is all this?
+    - How is this used for RAG?
+    - What is Amazon S3 Vectors
+    - What is Amazon opensearch service?
+    - What are Vector buckets, Vector indexes, Vector APIs?
     - Any other recommendations or interesting tidbits?
 
