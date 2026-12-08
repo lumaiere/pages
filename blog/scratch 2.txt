@@ -1,18 +1,13 @@
 **Context**
-    Responses are by default too long and complex.  Unless prompted very clearly, responses are verbose and overly complicated.  
     
-    You ask for an Excel spreadhseet and you get something beautiful but complex with several interlinked tabs and a book of instructions.
-
-    You ask for a Word doc and you get a work of art but it is not editable by human hands anymore.  You want to make a small correction to a heading, forget it.
-
-
+    
 **Objective** 
 
 - Write a compelling blog
 
 **Details**
 
-- topic:  The keynote with AI: Simplify
+- topic:  Is Cursor now Grok Build?
 - tone: friendly, very humorous, light, conversational, and mildly educational
 - author: AI Persona Dave LumAI
 - author should be included in a brief funny intro but NOT in the blog content (other than the Medium link)

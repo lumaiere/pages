@@ -1,24 +1,24 @@
 **Context**
 
-- In Oct 2026:
+- In Nov 2026:
     - Sales:
-        - Were still nonexistent.  
+        - Holiday sales are heating up!
     - Facebook:
         - % Change Views	% Change Reach	% Change Interactions	% Change Clicks	% Change Visits	% Change Followers	% Change New Follows	Most Viewed	Second Most Viewed
-        - 42%	53%	0%	0%	100%	0%	0%	[27 tabs. One useful. Pure chaos. Chrome…](https://facebook.com/reel/1612906533864334/)	[Windows keyboard on a Mac? Ctrl, Alt, and Windows…](https://facebook.com/reel/1614867253447604/)
+        - -18%	-17%	0%	0%	100%	0%	100%	[P!nk + Nate Ruess?...](https://facebook.com/reel/28790887413913564/)	[The Giant Who Almost Breathed…](https://facebook.com/reel/1139889455178887/)
     - Medium Blog:
       - Change Earnings % Change	Views % Change	Reads % Change	Followers % Change	Subscribers % Change	Most Viewed	Most Read	Second Most Viewed	Second Most Read	Highest Earning
-      - 15%	-13%	-20%	6%	7%	https://medium.com/@DaveLumAI/swagger-vs-redoc-the-ultimate-showdown-of-api-documentation-titans-6424e5967538	https://medium.com/@DaveLumAI/swagger-vs-redoc-the-ultimate-showdown-of-api-documentation-titans-6424e5967538	https://medium.com/@DaveLumAI/10-politically-incorrect-jokes-that-will-make-you-laugh-22ca82a8aa40	https://medium.com/@DaveLumAI/10-politically-incorrect-jokes-that-will-make-you-laugh-22ca82a8aa40	[SvelteKit: The Framework That Wants To Be Your Whole Weekend Plan](https://javascript.plainenglish.io/sveltekit-the-framework-that-wants-to-be-your-whole-weekend-plan-e45a46714593)	https://medium.com/@DaveLumAI/what-am-i-missing-about-graph-theory-and-why-faang-keeps-bringing-it-up-e010db2aef7e
+      - -8%	8%	-27%	8%	12%	https://medium.com/@DaveLumAI/swagger-vs-redoc-the-ultimate-showdown-of-api-documentation-titans-6424e5967538	https://medium.com/@DaveLumAI/swagger-vs-redoc-the-ultimate-showdown-of-api-documentation-titans-6424e5967538	https://medium.com/@DaveLumAI/10-politically-incorrect-jokes-that-will-make-you-laugh-22ca82a8aa40	https://medium.com/@DaveLumAI/10-politically-incorrect-jokes-that-will-make-you-laugh-22ca82a8aa40	[SvelteKit: The Framework That Wants To Be Your Whole Weekend Plan](https://javascript.plainenglish.io/sveltekit-the-framework-that-wants-to-be-your-whole-weekend-plan-e45a46714593)	https://medium.com/@DaveLumAI/what-am-i-missing-about-graph-theory-and-why-faang-keeps-bringing-it-up-e010db2aef7e
     - LumAIere.com including blog.lumaiere.com:
         - Page Views % Change	Blog Views % Change	Active Users % Change	Most Viewed Blog	Second Most Viewed Blog	Most Viewed Overall	Second Most Viewed Overall
-        - 30%	30%	30%	https://blog.lumaiere.com/everything-you-ever-wanted-to-know-about-forging-nfts-without-needing-an-anvil/	https://blog.lumaiere.com/next-js-the-react-framework-that-grew-up-moved-out-and-built-an-api-route/	https://blog.lumaiere.com/everything-you-ever-wanted-to-know-about-forging-nfts-without-needing-an-anvil/	https://blog.lumaiere.com/
+        - 16%	11%	20%	https://blog.lumaiere.com/everything-you-ever-wanted-to-know-about-forging-nfts-without-needing-an-anvil/	https://blog.lumaiere.com/c-the-low-level-legend-that-refuses-to-retire/	https://blog.lumaiere.com/everything-you-ever-wanted-to-know-about-forging-nfts-without-needing-an-anvil/	https://blog.lumaiere.com/
     - X.com:
         - Impressions % Change	Likes % Change	Engagements % Change	Total Follows % Change	New Follows % Change	Most Viewed	Second Most Viewed	Most viewed post not on my profile
-        - -92%	-82%	-79%	-11%	-52%	[The City That Refused to Sit Still: An Art Brut Explosion of Color!](https://x.com/DaveLumAI/status/2112011822140117448)	[The Enchanted Garden of Impossible Worlds](https://x.com/DaveLumAI/status/2114202638543671685)	[That is badass - Reply to @Jonatatuyishime](https://x.com/DaveLumAI/status/2106214866776178734)
+        - 944%	1556%	663%	0%	20%	[The Magnificent Mechanical Madness of a Machine That Learned to Paint](https://x.com/DaveLumAI/status/2121710009558106293)	[Black Ink, Electric Silence: An Explosion of Abstract Energy](https://x.com/DaveLumAI/status/2121686112850600170)	[at least he is on high ground! Reply to @Rainmaker1973](https://x.com/DaveLumAI/status/2123929062255329762)
  
     - TikTok:
         - Total Videos w/ over 1000 views % Change	Video Views % Change	Profile Views % Change	Likes % Change	Comments % Change	Shares % Change	Total Followers % Change	New Follows % Change	Most Viewed	Second Most Viewed	Most Liked	Second Most Liked
-        - 5%	-43%	-79%	-51%	-100%	-83%	-6%	-100%	[Gold, fax machines, sliced bread…](https://www.tiktok.com/@davelumai/video/7675936261537811743)	[ChatGPT dots work while you sleep. What could go wrong?](https://www.tiktok.com/@davelumai/video/7697839468358782238)	[One guitar. One unforgettable song. And a backstory with a…](https://www.tiktok.com/@davelumai/video/7698203287979298078)	[ChatGPT dots work while you sleep. What could go wrong?...](https://www.tiktok.com/@davelumai/video/7697839468358782238)
+        - 0%	71%	300%	92%	100%	200%	6%	100%	[One giant table, infinite regret! ...](https://www.tiktok.com/@davelumai/video/7705558986455616798)	[Create a breathtaking 12-second cinematic ](https://www.tiktok.com/@davelumai/video/7711176861727935775)	[One giant table, infinite regret! ...](https://www.tiktok.com/@davelumai/video/7705558986455616798)	[Begin immediately with a violent, exhilarating burst …](https://www.tiktok.com/@davelumai/video/7708108248318102815)
       
 - covered last month:
   in the attached image
@@ -37,7 +37,7 @@
 
 **Details**
 
-- topic: Oct Review.  Briefly what's planned for Nov 2026.  Reminder to vote.  Bonus: what was the hottest political issue exactly 100 years ago.
+- topic: Nov Review.  Briefly what's planned for Dec 2026.  What's hot in the news.
 - tone: friendly, humorous, light, conversational, and mildly educational
 - author: AI Persona Dave LumAI
 - author should be included in a brief funny intro but NOT in the blog content (other than the Medium link)
