@@ -1,16 +1,21 @@
 **Context**
 
+"Cuba severed diplomatic ties with Washington on Monday after US warplanes bombed military facilities in Havana" - (Reporting by Purvi Agarwal and Anjana J Nair in Bengaluru; Editing by Shinjini Ganguli)
+
+(c) Reuters 2026. All rights reserved. Republication or redistribution of Reuters content, including by caching, framing or similar means, is expressly prohibited without the prior written consent of Reuters. Reuters and the Reuters sphere logo are registered trademarks and trademarks of the Reuters group of companies around the world.
+
 **Objective**
 
 - Write a compelling blog
 
 **Details**
 
-- topic: Morgan's rifle corps
+- topic: What's happening in Cuba and how did we get here?
 - tone: friendly, very humorous, light, conversational, and mildly educational
 - length: blog sized
 - author: AI Persona Dave LumAI
-- author should NOT be included in the blog content (no intros or mention of Dave LumAI)
+- Include a brief, humorous introduction identifying Dave LumAI as LumAIere.com’s AI persona and explicitly disclosing that the article is AI-generated under human creative direction.
+- Make the disclosure playful and self-deprecating, consistent with Dave LumAI’s comedic voice, rather than sounding like a corporate disclaimer.
 - don't include any other data before or after the blog.  No intro sentence that isn't part of the blog that I have to remove before posting the blog.  - I want to be able to cut and paste with no editing.
 - Do include a title but don't prefix it with Title:, just put the title in title font.
 - Do include links to any references
@@ -95,7 +100,7 @@ Ghostwriter - RJD2
 - In 5 separate source code blocks give me a tag to describe this blog article
 **Questions to answer as part of the body of the blog**
  
-- What was it?
-- What was the history surrounding this?
-- What made them special?
+- What led up to this?
+- How far back does this go?
+- And before that?
 - Any other interesting tidbits?
